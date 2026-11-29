@@ -50,6 +50,13 @@ npm install
    Ao regerar mídia já publicada, suba a versão (`VERSION` aqui e
    `HELP_MEDIA_VERSION` em `src/lib/help/media.ts`) para furar o cache.
 
+## Manter a demo em dia
+
+`sql/05-atualizar-demo.sql` (como `postgres`, pode repetir) estende o trial
+da demo e desloca as datas operacionais para a última venda cair hoje. Rode
+antes de gravar vídeo ou capturar telas: sem isso o painel bloqueia (trial
+vencido) e o dashboard "últimos 30 dias" fica vazio.
+
 ## Limpeza
 
 `sql/99-limpeza.sql` remove a empresa demo e os 4 usuários. Revise antes: ele
